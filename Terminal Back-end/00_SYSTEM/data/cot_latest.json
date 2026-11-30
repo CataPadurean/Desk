@@ -1,17 +1,16 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "CFTC TFF (Leveraged Funds)",
  "markets": {
   "EUR": {
    "category": "Leveraged Funds (TFF)",
-   "as_of": "2026-11-17",
-   "net": -76587,
-   "delta_1w": -4911,
-   "pct_oi": -8.8,
-   "percentile_52w": 4,
-   "extreme": "SHORT",
+   "as_of": "2026-11-24",
+   "net": -56223,
+   "delta_1w": 20364,
+   "pct_oi": -6.1,
+   "percentile_52w": 21,
+   "extreme": null,
    "history_13w": [
-    -38359,
     -38173,
     -33285,
     -28156,
@@ -23,19 +22,19 @@
     -71574,
     -78559,
     -71676,
-    -76587
+    -76587,
+    -56223
    ]
   },
   "GBP": {
    "category": "Leveraged Funds (TFF)",
-   "as_of": "2026-11-17",
-   "net": 28790,
-   "delta_1w": -5705,
-   "pct_oi": 12.3,
-   "percentile_52w": 54,
+   "as_of": "2026-11-24",
+   "net": 26908,
+   "delta_1w": -1882,
+   "pct_oi": 10.4,
+   "percentile_52w": 48,
    "extreme": null,
    "history_13w": [
-    47909,
     43167,
     34627,
     18878,
@@ -47,19 +46,19 @@
     17195,
     26663,
     34495,
-    28790
+    28790,
+    26908
    ]
   },
   "JPY": {
    "category": "Leveraged Funds (TFF)",
-   "as_of": "2026-11-17",
-   "net": -23790,
-   "delta_1w": -6935,
-   "pct_oi": -6.1,
-   "percentile_52w": 87,
-   "extreme": null,
+   "as_of": "2026-11-24",
+   "net": -7682,
+   "delta_1w": 16108,
+   "pct_oi": -1.6,
+   "percentile_52w": 96,
+   "extreme": "LONG",
    "history_13w": [
-    -77042,
     -102188,
     -49098,
     23170,
@@ -71,19 +70,19 @@
     -14630,
     -14817,
     -16855,
-    -23790
+    -23790,
+    -7682
    ]
   },
   "CHF": {
    "category": "Leveraged Funds (TFF)",
-   "as_of": "2026-11-17",
-   "net": -19763,
-   "delta_1w": -3693,
-   "pct_oi": -15.6,
-   "percentile_52w": 2,
+   "as_of": "2026-11-24",
+   "net": -16802,
+   "delta_1w": 2961,
+   "pct_oi": -11.5,
+   "percentile_52w": 8,
    "extreme": "SHORT",
    "history_13w": [
-    -8825,
     -10298,
     -13440,
     -14964,
@@ -95,19 +94,19 @@
     -17502,
     -16845,
     -16070,
-    -19763
+    -19763,
+    -16802
    ]
   },
   "CAD": {
    "category": "Leveraged Funds (TFF)",
-   "as_of": "2026-11-17",
-   "net": -72118,
-   "delta_1w": -3913,
-   "pct_oi": -20.1,
-   "percentile_52w": 37,
+   "as_of": "2026-11-24",
+   "net": -71797,
+   "delta_1w": 321,
+   "pct_oi": -18.2,
+   "percentile_52w": 38,
    "extreme": null,
    "history_13w": [
-    -72092,
     -68750,
     -55448,
     -39022,
@@ -119,19 +118,19 @@
     -96747,
     -86302,
     -68205,
-    -72118
+    -72118,
+    -71797
    ]
   },
   "AUD": {
    "category": "Leveraged Funds (TFF)",
-   "as_of": "2026-11-17",
-   "net": 37980,
-   "delta_1w": -12839,
-   "pct_oi": 10.1,
-   "percentile_52w": 25,
+   "as_of": "2026-11-24",
+   "net": 35980,
+   "delta_1w": -2000,
+   "pct_oi": 7.3,
+   "percentile_52w": 23,
    "extreme": null,
    "history_13w": [
-    54061,
     49662,
     49779,
     61135,
@@ -143,19 +142,19 @@
     48414,
     50106,
     50819,
-    37980
+    37980,
+    35980
    ]
   },
   "NZD": {
    "category": "Leveraged Funds (TFF)",
-   "as_of": "2026-11-17",
-   "net": -23595,
-   "delta_1w": 1237,
-   "pct_oi": -17.2,
-   "percentile_52w": 23,
+   "as_of": "2026-11-24",
+   "net": -21072,
+   "delta_1w": 2523,
+   "pct_oi": -12.4,
+   "percentile_52w": 37,
    "extreme": null,
    "history_13w": [
-    -31994,
     -22338,
     -17350,
     -1766,
@@ -167,19 +166,19 @@
     -22554,
     -23154,
     -24832,
-    -23595
+    -23595,
+    -21072
    ]
   },
   "DXY": {
    "category": "Leveraged Funds (TFF)",
-   "as_of": "2026-11-17",
-   "net": -1251,
-   "delta_1w": -4101,
-   "pct_oi": -2.2,
+   "as_of": "2026-11-24",
+   "net": -565,
+   "delta_1w": 686,
+   "pct_oi": -1.0,
    "percentile_52w": 62,
    "extreme": null,
    "history_13w": [
-    9189,
     7133,
     6186,
     -4909,
@@ -191,7 +190,8 @@
     3158,
     3311,
     2850,
-    -1251
+    -1251,
+    -565
    ]
   }
  }
