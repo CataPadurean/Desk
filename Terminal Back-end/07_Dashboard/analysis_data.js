@@ -1,6 +1,6 @@
 // GENERAT de update_data.py / Claude — nu edita manual.
 window.ANALYSIS_DATA = {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "regime": "RISK-ON curat, confirmat de date proaspete (refresh 11.08): VIX 14,9 (percentila 8, minim de an), spread high-yield 2,70% (percentila 9) și S&P +3,16% pe 20 de ședințe — toate la extreme calme. Petrolul a urcat brusc (Brent +7%, spre 87-88$) pe eșecul negocierilor SUA-Iran despre Hormuz, iar aurul a spart în sus (~4.388-4.400$) pe repricing dovish Fed + cerere de refugiu — ambele urcă simultan cu bursa, semn de acoperire sub suprafață chiar și într-un risc-on curat. NFP iulie a ratat masiv (-23k vs +80k așteptat), a tăiat șansele de hike Fed din septembrie de la 55% spre ~42% și a lăsat dolarul la extrem de poziționare: COT DXY la percentila 100 (long plin, cel mai crowded posibil), cu EUR/CAD/CHF/NZD toate short adânc (percentila 4-9) — combustibil de squeeze pe partea cealaltă. CPI SUA de mâine (12.08) e catalizatorul central al săptămânii pentru toate tezele.",
  "regime_date": "2026-08-10",
  "sentiment": {
@@ -116,15 +116,15 @@ window.ANALYSIS_DATA = {
    "view": "Disident hawkish nou (Takata, 1,25%), Ueda vigilent la inflație, plus stimul fiscal (reducere taxă consum) care ar putea forța compensare prin înăsprire",
    "edge": "Edge-ul e deja mult prețuit pentru octombrie; ce nu e prețuit e al doilea pas pe orizontul de 2 ani",
    "policy_rate": 1.0,
-   "yield": 1.823,
+   "yield": 1.796,
    "tenor": "2Y",
-   "market_bp": 82,
-   "market_delta_bp": -4,
-   "edge_bp": -32,
+   "market_bp": 80,
+   "market_delta_bp": -6,
+   "edge_bp": -30,
    "dir": "ANTI-JPY",
-   "method": "(2Y 1.823 − politică 1.0) × 100",
+   "method": "(2Y 1.796 − politică 1.0) × 100",
    "group_avg_bp": 78,
-   "rel_bp": 4
+   "rel_bp": 2
   },
   "CHF": {
    "view_bp": -25,
@@ -887,7 +887,7 @@ window.ANALYSIS_DATA = {
   }
  },
  "regime_calc": {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "asof": "2026-12-11",
   "score": -2,
   "raw": -2.0,
@@ -936,7 +936,7 @@ window.ANALYSIS_DATA = {
  "trades_fx": [],
  "trades_intraday": [],
  "cot": {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "CFTC TFF (Leveraged Funds)",
   "markets": {
    "EUR": {
@@ -1134,7 +1134,7 @@ window.ANALYSIS_DATA = {
   }
  },
  "yields": {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "status": {
    "US": "ok",
    "EUR": "ok",
@@ -1206,14 +1206,14 @@ window.ANALYSIS_DATA = {
    },
    "JPY": {
     "2Y": {
-     "date": "2026-12-10",
-     "value": 1.823,
-     "delta_1w": -0.039
+     "date": "2026-12-11",
+     "value": 1.796,
+     "delta_1w": -0.056
     },
     "10Y": {
-     "date": "2026-12-10",
-     "value": 2.681,
-     "delta_1w": -0.129
+     "date": "2026-12-11",
+     "value": 2.586,
+     "delta_1w": -0.197
     }
    },
    "CHF": {
@@ -1271,12 +1271,12 @@ window.ANALYSIS_DATA = {
    },
    "USDJPY": {
     "2Y": {
-     "value": 2.957,
-     "delta_1w": -0.041
+     "value": 2.984,
+     "delta_1w": -0.024
     },
     "10Y": {
-     "value": 2.249,
-     "delta_1w": -0.021
+     "value": 2.344,
+     "delta_1w": 0.047
     }
    },
    "USDCHF": {
@@ -2304,10 +2304,6 @@ window.ANALYSIS_DATA = {
    "JPY": {
     "2Y": [
      [
-      "2026-10-27",
-      1.888
-     ],
-     [
       "2026-10-28",
       1.915
      ],
@@ -2422,13 +2418,13 @@ window.ANALYSIS_DATA = {
      [
       "2026-12-10",
       1.823
+     ],
+     [
+      "2026-12-11",
+      1.796
      ]
     ],
     "10Y": [
-     [
-      "2026-10-27",
-      2.829
-     ],
      [
       "2026-10-28",
       2.867
@@ -2544,6 +2540,10 @@ window.ANALYSIS_DATA = {
      [
       "2026-12-10",
       2.681
+     ],
+     [
+      "2026-12-11",
+      2.586
      ]
     ]
    },
@@ -3645,7 +3645,7 @@ window.ANALYSIS_DATA = {
      "bnk": "Bloc majoritar bearish/neutru (ING, MUFG, Natixis x2, TMV) pe NFP -23k și CPI aștept slab mâine, dar nu unanim: Danske (conv. 4-5) și CACIB (via funding EM) rămân structural bullish, iar 3 disidenți FOMC au cerut deja hike. Tilt bearish, nu convingere puternică — CPI de mâine decide.",
      "cb": "edge -128bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „negativ\"",
-     "yld": "Δ2Y -0.080, adică +0.022 față de media grupului",
+     "yld": "Δ2Y -0.080, adică +0.024 față de media grupului",
      "cot": "poziționare neutră (percentila 38)",
      "reg": "regim -2 × beta -0.5 (VIX 26.23, percentila 94 pe 1 an · spread high yield 3.76%, percentila 99 pe 1 an · S&P -6.93% pe 20 de ședințe, -3.16% pe 5)",
      "sea": "media lunii +0.31%, hit 59% (7 perechi)"
@@ -3670,7 +3670,7 @@ window.ANALYSIS_DATA = {
      "bnk": "Fără consens: TMV (CB) și MUFG văd EUR susținut de un ECB mai hawkish decât acum o lună, dar Danske (conv. 5, cea mai înaltă convingere din tot batch-ul) e explicit bearish EUR/USD pe 12 luni, iar ING/KBC stau neutru tehnic.",
      "cb": "edge -23bp — aliniat cu pricing-ul (sub pragul de 25bp)",
      "ind": "etichetă manuală „pozitiv\"",
-     "yld": "Δ2Y -0.070, adică +0.033 față de media grupului",
+     "yld": "Δ2Y -0.070, adică +0.036 față de media grupului",
      "cot": "short aglomerat (percentila 2) — combustibil de squeeze",
      "reg": "regim -2 × beta +0.0 (VIX 26.23, percentila 94 pe 1 an · spread high yield 3.76%, percentila 99 pe 1 an · S&P -6.93% pe 20 de ședințe, -3.16% pe 5)",
      "sea": "media lunii +0.02%, hit 40% (1 perechi)"
@@ -3695,7 +3695,7 @@ window.ANALYSIS_DATA = {
      "bnk": "TMV (fundamental, CB) vede BoE încă divizată spre hike (6-3, gilt cel mai ridicat din G7) — bullish; CACIB vine cu un sell tehnic/poziționare explicit contrarian față de propriul flux de clienți (care cumpărau GBP). Cele două lecturi nu se confirmă reciproc, KBC stă neutru.",
      "cb": "edge -66bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „mixt\"",
-     "yld": "Δ2Y -0.064, adică +0.040 față de media grupului",
+     "yld": "Δ2Y -0.064, adică +0.043 față de media grupului",
      "cot": "short aglomerat (percentila 4) — combustibil de squeeze",
      "reg": "regim -2 × beta -0.3 (VIX 26.23, percentila 94 pe 1 an · spread high yield 3.76%, percentila 99 pe 1 an · S&P -6.93% pe 20 de ședințe, -3.16% pe 5)",
      "sea": "media lunii -0.58%, hit 30% (1 perechi)"
@@ -3718,9 +3718,9 @@ window.ANALYSIS_DATA = {
     },
     "why": {
      "bnk": "Contradicția clasică a săptămânii: TMV (fundamental, disident hawkish la BoJ, hike octombrie ~96% prețuit) e bullish JPY, dar bloc-ul comercial (ING, Westpac, CACIB, Danske pe termen scurt) arată short JPY reconstruit după intervenția BoJ-Trezorerie SUA, cu MUFG însuși întorcându-se de la Bullish (07.08) la Neutru (10.08) în decurs de 3 zile.",
-     "cb": "edge -32bp — deja prețuit peste view-ul desk-ului",
+     "cb": "edge -30bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „mixt\"",
-     "yld": "Δ2Y -0.039, adică +0.069 față de media grupului",
+     "yld": "Δ2Y -0.056, adică +0.052 față de media grupului",
      "cot": "long aglomerat (percentila 96) — vulnerabil la dezamăgire",
      "reg": "regim -2 × beta -1.0 (VIX 26.23, percentila 94 pe 1 an · spread high yield 3.76%, percentila 99 pe 1 an · S&P -6.93% pe 20 de ședințe, -3.16% pe 5)",
      "sea": "media lunii +0.06%, hit 50% (1 perechi)"
@@ -3745,7 +3745,7 @@ window.ANALYSIS_DATA = {
      "bnk": "O singură sursă (TMV), și intern contradictorie: politica SNB e dovish (discuție de dobânzi negative în septembrie), dar raportul prognozează totuși apreciere CHF pe fluxuri de refugiu, nu pe rată. Nicio bancă comercială din batch nu a scris o teză proprie pe franc.",
      "cb": "edge -74bp — deja prețuit peste view-ul desk-ului [citire pe 10Y — 2Y indisponibil]",
      "ind": "etichetă manuală „negativ\"",
-     "yld": "Δ10Y -0.137, adică -0.043 față de media grupului [10Y — 2Y indisponibil]",
+     "yld": "Δ10Y -0.137, adică -0.041 față de media grupului [10Y — 2Y indisponibil]",
      "cot": "poziționare neutră (percentila 29)",
      "reg": "regim -2 × beta +0.5 (VIX 26.23, percentila 94 pe 1 an · spread high yield 3.76%, percentila 99 pe 1 an · S&P -6.93% pe 20 de ședințe, -3.16% pe 5)",
      "sea": "media lunii +0.18%, hit 60% (1 perechi)"
@@ -3770,7 +3770,7 @@ window.ANALYSIS_DATA = {
      "bnk": "Singurele două surse din batch (TMV, MUFG) sunt aliniate bullish: GDP T2 a bătut cu mult proiecția proprie BoC (3,4% vs 2,5%), bias-ul de relaxare a dispărut, iar petrolul mai ridicat susține CAD. Breadth redusă (2 surse) ține scorul la +1, nu +2.",
      "cb": "edge -69bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „pozitiv\"",
-     "yld": "Δ2Y -0.260, adică -0.184 față de media grupului",
+     "yld": "Δ2Y -0.260, adică -0.181 față de media grupului",
      "cot": "poziționare neutră (percentila 56)",
      "reg": "regim -2 × beta +1.0 (VIX 26.23, percentila 94 pe 1 an · spread high yield 3.76%, percentila 99 pe 1 an · S&P -6.93% pe 20 de ședințe, -3.16% pe 5)",
      "sea": "media lunii -0.31%, hit 30% (1 perechi)"
@@ -3795,7 +3795,7 @@ window.ANALYSIS_DATA = {
      "bnk": "Cel mai aliniat bloc din tot batch-ul: TMV, MUFG (de două ori, inclusiv o idee nouă Long AUD/JPY) și ING converg independent pe AUD bullish — RBA hawkish-hold, ~44% din analiști încă văd un hike, plus suportul de la petrol/cupru.",
      "cb": "edge +5bp — aliniat cu pricing-ul (sub pragul de 25bp)",
      "ind": "etichetă manuală „mixt\"",
-     "yld": "Δ2Y -0.123, adică -0.027 față de media grupului",
+     "yld": "Δ2Y -0.123, adică -0.025 față de media grupului",
      "cot": "short aglomerat (percentila 2) — combustibil de squeeze",
      "reg": "regim -2 × beta +1.0 (VIX 26.23, percentila 94 pe 1 an · spread high yield 3.76%, percentila 99 pe 1 an · S&P -6.93% pe 20 de ședințe, -3.16% pe 5)",
      "sea": "media lunii -0.50%, hit 30% (1 perechi)"
@@ -3820,7 +3820,7 @@ window.ANALYSIS_DATA = {
      "bnk": "Singura sursă (TMV): prima majorare RBNZ din 2023, ciclu deschis spre ~3,00% OCR. Convingere temperată de propriul raport — șomaj la maxim de 11 ani (5,6%) și inflație ex-combustibil doar în bandă (2,9%) — risc dovish real la Declarația de mâine (12.08).",
      "cb": "edge -65bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „mixt\"",
-     "yld": "Δ2Y -0.020, adică +0.090 față de media grupului",
+     "yld": "Δ2Y -0.020, adică +0.093 față de media grupului",
      "cot": "poziționare neutră (percentila 35)",
      "reg": "regim -2 × beta +1.0 (VIX 26.23, percentila 94 pe 1 an · spread high yield 3.76%, percentila 99 pe 1 an · S&P -6.93% pe 20 de ședințe, -3.16% pe 5)",
      "sea": "media lunii -1.04%, hit 50% (1 perechi)"
