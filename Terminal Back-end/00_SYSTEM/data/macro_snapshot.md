@@ -1,4 +1,4 @@
-# MACRO SNAPSHOT — 2026-12-17
+# MACRO SNAPSHOT — 2026-12-18
 
 ## COT (as of 2026-12-14) — Leveraged Funds (TFF)
 
@@ -17,33 +17,33 @@
 
 | | 2Y | Δ2Y | 10Y | Δ10Y |
 |---|---|---|---|---|
-| US | 4.67 | -0.16 | 4.84 | -0.17 |
-| EUR | 2.867 | -0.109 | 3.152 | -0.078 |
-| GBP | 4.436 | -0.219 | 4.971 | -0.144 |
-| JPY | 1.822 | +0.0 | 2.614 | -0.08 |
-| CHF *(parțial — 2Y indisponibil)* | — | — | 0.51 | -0.055 |
+| US | 4.71 | -0.07 | 4.9 | -0.02 |
+| EUR | 2.969 | -0.005 | 3.214 | +0.013 |
+| GBP | 4.483 | -0.181 | 5.04 | -0.054 |
+| JPY | 1.865 | +0.042 | 2.701 | +0.02 |
+| CHF *(parțial — 2Y indisponibil)* | — | — | 0.525 | +0.033 |
 | CAD | 3.13 | -0.1 | 3.58 | -0.04 |
-| AUD | 4.545 | -0.123 | 4.762 | -0.155 |
+| AUD | 4.465 | -0.08 | 4.668 | -0.094 |
 | NZD *(stale — ultima valoare 2026-07-30)* | 3.65 | -0.02 | 4.73 | +0.01 |
 
 ## Spread-uri 2Y/10Y vs USD (criteriul 4)
 
 | Pereche | Spread 2Y | Δ | Spread 10Y | Δ |
 |---|---|---|---|---|
-| EURUSD | -1.803 | +0.051 | -1.688 | +0.092 |
-| GBPUSD | -0.234 | -0.059 | 0.131 | +0.026 |
-| USDJPY | 2.848 | -0.16 | 2.226 | -0.09 |
-| USDCHF | — | — | 4.33 | -0.115 |
-| USDCAD | 1.54 | -0.06 | 1.26 | -0.13 |
-| AUDUSD | -0.125 | +0.037 | -0.078 | +0.015 |
-| NZDUSD | -1.02 | +0.14 | -0.11 | +0.18 |
+| EURUSD | -1.741 | +0.065 | -1.686 | +0.033 |
+| GBPUSD | -0.227 | -0.111 | 0.14 | -0.034 |
+| USDJPY | 2.845 | -0.112 | 2.199 | -0.04 |
+| USDCHF | — | — | 4.375 | -0.053 |
+| USDCAD | 1.58 | +0.03 | 1.32 | +0.02 |
+| AUDUSD | -0.245 | -0.01 | -0.232 | -0.074 |
+| NZDUSD | -1.06 | +0.05 | -0.17 | +0.03 |
 
 *Interpretare: spread 2Y în creștere = suport pentru prima valută din pereche (playbook §3.1.3).*
 
-## Regim de risc (criteriul 6) — scor -2 (RISK-OFF)
+## Regim de risc (criteriul 6) — scor -1 (RISK-OFF (incipient))
 
 | Componentă | Valoare | Percentilă 1y | Scor |
 |---|---|---|---|
-| VIX | 23.77 | 87 | -2 |
-| HY OAS | 3.89 | 100 | -2 |
-| S&P momentum | -4.99 | — | -2 |
+| VIX | 20.38 | 77 | -1 |
+| HY OAS | 3.71 | 96 | -2 |
+| S&P momentum | -1.73 | — | +0 |
