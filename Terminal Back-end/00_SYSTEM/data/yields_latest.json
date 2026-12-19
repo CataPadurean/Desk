@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "status": {
   "US": "ok",
   "EUR": "ok",
@@ -11,7 +11,7 @@
   "NZD": "stale — ultima valoare 2026-07-30 (src_rbnz: RuntimeError: RBNZ B2: HTTP Error 403: Forbidden || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi) 2Y: date vechi (2026-07-30) || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi) 10Y: date vechi (2026-07-30) || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi): fără tenoruri noi/proaspete)"
  },
  "sources": {
-  "US": "2Y: FRED · 10Y: FRED",
+  "US": "2Y: US Treasury · 10Y: US Treasury",
   "EUR": "2Y: ECB (curba AAA euro area) · 10Y: ECB (curba AAA euro area)",
   "GBP": "2Y: BoE (curba GLC nominală) · 10Y: BoE (curba GLC nominală)",
   "CAD": "2Y: BoC Valet · 10Y: BoC Valet",
@@ -23,14 +23,14 @@
  "levels": {
   "US": {
    "2Y": {
-    "date": "2026-12-16",
-    "value": 4.71,
-    "delta_1w": -0.07
+    "date": "2026-12-18",
+    "value": 4.81,
+    "delta_1w": 0.07
    },
    "10Y": {
-    "date": "2026-12-16",
-    "value": 4.9,
-    "delta_1w": -0.02
+    "date": "2026-12-18",
+    "value": 4.98,
+    "delta_1w": 0.1
    }
   },
   "EUR": {
@@ -116,82 +116,74 @@
  "spreads": {
   "EURUSD": {
    "2Y": {
-    "value": -1.741,
-    "delta_1w": 0.065
+    "value": -1.841,
+    "delta_1w": -0.075
    },
    "10Y": {
-    "value": -1.686,
-    "delta_1w": 0.033
+    "value": -1.766,
+    "delta_1w": -0.087
    }
   },
   "GBPUSD": {
    "2Y": {
-    "value": -0.227,
-    "delta_1w": -0.111
+    "value": -0.327,
+    "delta_1w": -0.251
    },
    "10Y": {
-    "value": 0.14,
-    "delta_1w": -0.034
+    "value": 0.06,
+    "delta_1w": -0.154
    }
   },
   "USDJPY": {
    "2Y": {
-    "value": 2.845,
-    "delta_1w": -0.112
+    "value": 2.945,
+    "delta_1w": 0.028
    },
    "10Y": {
-    "value": 2.199,
-    "delta_1w": -0.04
+    "value": 2.279,
+    "delta_1w": 0.08
    }
   },
   "USDCHF": {
    "10Y": {
-    "value": 4.375,
-    "delta_1w": -0.053
+    "value": 4.455,
+    "delta_1w": 0.067
    }
   },
   "USDCAD": {
    "2Y": {
-    "value": 1.58,
-    "delta_1w": 0.03
+    "value": 1.68,
+    "delta_1w": 0.17
    },
    "10Y": {
-    "value": 1.32,
-    "delta_1w": 0.02
+    "value": 1.4,
+    "delta_1w": 0.14
    }
   },
   "AUDUSD": {
    "2Y": {
-    "value": -0.245,
-    "delta_1w": -0.01
+    "value": -0.345,
+    "delta_1w": -0.15
    },
    "10Y": {
-    "value": -0.232,
-    "delta_1w": -0.074
+    "value": -0.312,
+    "delta_1w": -0.194
    }
   },
   "NZDUSD": {
    "2Y": {
-    "value": -1.06,
-    "delta_1w": 0.05
+    "value": -1.16,
+    "delta_1w": -0.09
    },
    "10Y": {
-    "value": -0.17,
-    "delta_1w": 0.03
+    "value": -0.25,
+    "delta_1w": -0.09
    }
   }
  },
  "history": {
   "US": {
    "2Y": [
-    [
-     "2026-11-03",
-     4.61
-    ],
-    [
-     "2026-11-04",
-     4.58
-    ],
     [
      "2026-11-05",
      4.46
@@ -303,17 +295,17 @@
     [
      "2026-12-16",
      4.71
+    ],
+    [
+     "2026-12-17",
+     4.81
+    ],
+    [
+     "2026-12-18",
+     4.81
     ]
    ],
    "10Y": [
-    [
-     "2026-11-03",
-     4.95
-    ],
-    [
-     "2026-11-04",
-     4.9
-    ],
     [
      "2026-11-05",
      4.84
@@ -425,6 +417,14 @@
     [
      "2026-12-16",
      4.9
+    ],
+    [
+     "2026-12-17",
+     4.99
+    ],
+    [
+     "2026-12-18",
+     4.98
     ]
    ]
   },

@@ -1,6 +1,6 @@
 // GENERAT de update_data.py / Claude — nu edita manual.
 window.ANALYSIS_DATA = {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "regime": "RISK-ON curat, confirmat de date proaspete (refresh 11.08): VIX 14,9 (percentila 8, minim de an), spread high-yield 2,70% (percentila 9) și S&P +3,16% pe 20 de ședințe — toate la extreme calme. Petrolul a urcat brusc (Brent +7%, spre 87-88$) pe eșecul negocierilor SUA-Iran despre Hormuz, iar aurul a spart în sus (~4.388-4.400$) pe repricing dovish Fed + cerere de refugiu — ambele urcă simultan cu bursa, semn de acoperire sub suprafață chiar și într-un risc-on curat. NFP iulie a ratat masiv (-23k vs +80k așteptat), a tăiat șansele de hike Fed din septembrie de la 55% spre ~42% și a lăsat dolarul la extrem de poziționare: COT DXY la percentila 100 (long plin, cel mai crowded posibil), cu EUR/CAD/CHF/NZD toate short adânc (percentila 4-9) — combustibil de squeeze pe partea cealaltă. CPI SUA de mâine (12.08) e catalizatorul central al săptămânii pentru toate tezele.",
  "regime_date": "2026-08-10",
  "sentiment": {
@@ -65,15 +65,15 @@ window.ANALYSIS_DATA = {
    "view": "Bloc majoritar (ING/MUFG/Natixis) vede Fed pe hold restul anului spre o ușoară relaxare a tonului, dar 3 disidenți FOMC au cerut deja hike — nu tăiem, dar nu mai vedem înăsprire netă",
    "edge": "CPI de mâine (12.08) e testul: o citire moale ar confirma edge-ul negativ, una fierbinte l-ar șterge",
    "policy_rate": 3.75,
-   "yield": 4.71,
+   "yield": 4.81,
    "tenor": "2Y",
-   "market_bp": 96,
-   "market_delta_bp": -7,
-   "edge_bp": -121,
+   "market_bp": 106,
+   "market_delta_bp": 7,
+   "edge_bp": -131,
    "dir": "ANTI-USD",
-   "method": "(2Y 4.71 − politică 3.75) × 100",
-   "group_avg_bp": 74,
-   "rel_bp": 22
+   "method": "(2Y 4.81 − politică 3.75) × 100",
+   "group_avg_bp": 76,
+   "rel_bp": 30
   },
   "EUR": {
    "view_bp": 50,
@@ -89,8 +89,8 @@ window.ANALYSIS_DATA = {
    "edge_bp": -22,
    "dir": "ALINIAT",
    "method": "(2Y 2.969 − politică 2.25) × 100",
-   "group_avg_bp": 74,
-   "rel_bp": -2
+   "group_avg_bp": 76,
+   "rel_bp": -4
   },
   "GBP": {
    "view_bp": 25,
@@ -106,8 +106,8 @@ window.ANALYSIS_DATA = {
    "edge_bp": -48,
    "dir": "ANTI-GBP",
    "method": "(2Y 4.483 − politică 3.75) × 100",
-   "group_avg_bp": 74,
-   "rel_bp": -1
+   "group_avg_bp": 76,
+   "rel_bp": -2
   },
   "JPY": {
    "view_bp": 50,
@@ -123,8 +123,8 @@ window.ANALYSIS_DATA = {
    "edge_bp": -36,
    "dir": "ANTI-JPY",
    "method": "(2Y 1.865 − politică 1.0) × 100",
-   "group_avg_bp": 74,
-   "rel_bp": 12
+   "group_avg_bp": 76,
+   "rel_bp": 10
   },
   "CHF": {
    "view_bp": -25,
@@ -140,8 +140,8 @@ window.ANALYSIS_DATA = {
    "edge_bp": -77,
    "dir": "ANTI-CHF",
    "method": "(10Y 0.525 − politică 0.0) × 100",
-   "group_avg_bp": 74,
-   "rel_bp": -22
+   "group_avg_bp": 76,
+   "rel_bp": -24
   },
   "CAD": {
    "view_bp": 25,
@@ -157,8 +157,8 @@ window.ANALYSIS_DATA = {
    "edge_bp": -63,
    "dir": "ANTI-CAD",
    "method": "(2Y 3.13 − politică 2.25) × 100",
-   "group_avg_bp": 74,
-   "rel_bp": 14
+   "group_avg_bp": 76,
+   "rel_bp": 12
   },
   "AUD": {
    "view_bp": 25,
@@ -174,8 +174,8 @@ window.ANALYSIS_DATA = {
    "edge_bp": 13,
    "dir": "ALINIAT",
    "method": "(2Y 4.465 − politică 4.35) × 100",
-   "group_avg_bp": 74,
-   "rel_bp": -62
+   "group_avg_bp": 76,
+   "rel_bp": -64
   },
   "NZD": {
    "view_bp": 50,
@@ -191,8 +191,8 @@ window.ANALYSIS_DATA = {
    "edge_bp": -65,
    "dir": "ANTI-NZD",
    "method": "(2Y 3.65 − politică 2.5) × 100",
-   "group_avg_bp": 74,
-   "rel_bp": 41
+   "group_avg_bp": 76,
+   "rel_bp": 40
   }
  },
  "playbook": [
@@ -931,24 +931,23 @@ window.ANALYSIS_DATA = {
    "credit": 0.35,
    "momentum": 0.3
   },
-  "status": "ok"
+  "status": "stale — ultima valoare bună 2026-12-17 (HTTPError)"
  },
  "trades_fx": [],
  "trades_intraday": [],
  "cot": {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "source": "CFTC TFF (Leveraged Funds)",
   "markets": {
    "EUR": {
     "category": "Leveraged Funds (TFF)",
-    "as_of": "2026-12-14",
-    "net": -76438,
-    "delta_1w": 5142,
-    "pct_oi": -7.6,
-    "percentile_52w": 8,
+    "as_of": "2026-12-16",
+    "net": -79224,
+    "delta_1w": -2786,
+    "pct_oi": -9.4,
+    "percentile_52w": 4,
     "extreme": "SHORT",
     "history_13w": [
-     -26694,
      -39265,
      -44261,
      -68001,
@@ -960,19 +959,19 @@ window.ANALYSIS_DATA = {
      -56223,
      -62701,
      -81580,
-     -76438
+     -76438,
+     -79224
     ]
    },
    "GBP": {
     "category": "Leveraged Funds (TFF)",
-    "as_of": "2026-12-14",
-    "net": -6549,
-    "delta_1w": -13693,
-    "pct_oi": -1.9,
-    "percentile_52w": 2,
+    "as_of": "2026-12-16",
+    "net": 5188,
+    "delta_1w": 11737,
+    "pct_oi": 2.1,
+    "percentile_52w": 6,
     "extreme": "SHORT",
     "history_13w": [
-     13239,
      4606,
      12432,
      10313,
@@ -984,19 +983,19 @@ window.ANALYSIS_DATA = {
      26908,
      20693,
      7144,
-     -6549
+     -6549,
+     5188
     ]
    },
    "JPY": {
     "category": "Leveraged Funds (TFF)",
-    "as_of": "2026-12-14",
-    "net": -20884,
-    "delta_1w": -20240,
-    "pct_oi": -4.4,
-    "percentile_52w": 85,
+    "as_of": "2026-12-16",
+    "net": -27749,
+    "delta_1w": -6865,
+    "pct_oi": -7.4,
+    "percentile_52w": 73,
     "extreme": null,
     "history_13w": [
-     7423,
      -14161,
      -25043,
      -33673,
@@ -1008,19 +1007,19 @@ window.ANALYSIS_DATA = {
      -7682,
      -25512,
      -644,
-     -20884
+     -20884,
+     -27749
     ]
    },
    "CHF": {
     "category": "Leveraged Funds (TFF)",
-    "as_of": "2026-12-14",
-    "net": -13225,
-    "delta_1w": -1471,
-    "pct_oi": -9.2,
-    "percentile_52w": 25,
+    "as_of": "2026-12-16",
+    "net": -12750,
+    "delta_1w": 475,
+    "pct_oi": -12.9,
+    "percentile_52w": 27,
     "extreme": null,
     "history_13w": [
-     -16457,
      -13995,
      -11350,
      -14941,
@@ -1032,19 +1031,19 @@ window.ANALYSIS_DATA = {
      -16802,
      -12055,
      -11754,
-     -13225
+     -13225,
+     -12750
     ]
    },
    "CAD": {
     "category": "Leveraged Funds (TFF)",
-    "as_of": "2026-12-14",
-    "net": -73446,
-    "delta_1w": -15977,
-    "pct_oi": -18.0,
-    "percentile_52w": 29,
+    "as_of": "2026-12-16",
+    "net": -57168,
+    "delta_1w": 16278,
+    "pct_oi": -19.1,
+    "percentile_52w": 58,
     "extreme": null,
     "history_13w": [
-     -46861,
      -69644,
      -79625,
      -88112,
@@ -1056,19 +1055,19 @@ window.ANALYSIS_DATA = {
      -71797,
      -64356,
      -57469,
-     -73446
+     -73446,
+     -57168
     ]
    },
    "AUD": {
     "category": "Leveraged Funds (TFF)",
-    "as_of": "2026-12-14",
-    "net": 15590,
-    "delta_1w": 6862,
-    "pct_oi": 3.2,
-    "percentile_52w": 6,
+    "as_of": "2026-12-16",
+    "net": 20437,
+    "delta_1w": 4847,
+    "pct_oi": 7.0,
+    "percentile_52w": 8,
     "extreme": "SHORT",
     "history_13w": [
-     58726,
      60592,
      54133,
      50591,
@@ -1080,19 +1079,19 @@ window.ANALYSIS_DATA = {
      35980,
      9621,
      8728,
-     15590
+     15590,
+     20437
     ]
    },
    "NZD": {
     "category": "Leveraged Funds (TFF)",
-    "as_of": "2026-12-14",
-    "net": -23345,
-    "delta_1w": -1131,
-    "pct_oi": -11.1,
-    "percentile_52w": 25,
+    "as_of": "2026-12-16",
+    "net": -21662,
+    "delta_1w": 1683,
+    "pct_oi": -16.3,
+    "percentile_52w": 40,
     "extreme": null,
     "history_13w": [
-     -4787,
      -1066,
      -787,
      -11619,
@@ -1104,19 +1103,19 @@ window.ANALYSIS_DATA = {
      -21072,
      -19007,
      -22214,
-     -23345
+     -23345,
+     -21662
     ]
    },
    "DXY": {
     "category": "Leveraged Funds (TFF)",
-    "as_of": "2026-12-14",
-    "net": 2465,
-    "delta_1w": 6245,
-    "pct_oi": 4.7,
-    "percentile_52w": 79,
+    "as_of": "2026-12-16",
+    "net": 1386,
+    "delta_1w": -1079,
+    "pct_oi": 2.6,
+    "percentile_52w": 73,
     "extreme": null,
     "history_13w": [
-     -4495,
      361,
      864,
      2076,
@@ -1128,13 +1127,14 @@ window.ANALYSIS_DATA = {
      -565,
      -1546,
      -3780,
-     2465
+     2465,
+     1386
     ]
    }
   }
  },
  "yields": {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "status": {
    "US": "ok",
    "EUR": "ok",
@@ -1146,7 +1146,7 @@ window.ANALYSIS_DATA = {
    "NZD": "stale — ultima valoare 2026-07-30 (src_rbnz: RuntimeError: RBNZ B2: HTTP Error 403: Forbidden || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi) 2Y: date vechi (2026-07-30) || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi) 10Y: date vechi (2026-07-30) || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi): fără tenoruri noi/proaspete)"
   },
   "sources": {
-   "US": "2Y: FRED · 10Y: FRED",
+   "US": "2Y: US Treasury · 10Y: US Treasury",
    "EUR": "2Y: ECB (curba AAA euro area) · 10Y: ECB (curba AAA euro area)",
    "GBP": "2Y: BoE (curba GLC nominală) · 10Y: BoE (curba GLC nominală)",
    "CAD": "2Y: BoC Valet · 10Y: BoC Valet",
@@ -1158,14 +1158,14 @@ window.ANALYSIS_DATA = {
   "levels": {
    "US": {
     "2Y": {
-     "date": "2026-12-16",
-     "value": 4.71,
-     "delta_1w": -0.07
+     "date": "2026-12-18",
+     "value": 4.81,
+     "delta_1w": 0.07
     },
     "10Y": {
-     "date": "2026-12-16",
-     "value": 4.9,
-     "delta_1w": -0.02
+     "date": "2026-12-18",
+     "value": 4.98,
+     "delta_1w": 0.1
     }
    },
    "EUR": {
@@ -1251,82 +1251,74 @@ window.ANALYSIS_DATA = {
   "spreads": {
    "EURUSD": {
     "2Y": {
-     "value": -1.741,
-     "delta_1w": 0.065
+     "value": -1.841,
+     "delta_1w": -0.075
     },
     "10Y": {
-     "value": -1.686,
-     "delta_1w": 0.033
+     "value": -1.766,
+     "delta_1w": -0.087
     }
    },
    "GBPUSD": {
     "2Y": {
-     "value": -0.227,
-     "delta_1w": -0.111
+     "value": -0.327,
+     "delta_1w": -0.251
     },
     "10Y": {
-     "value": 0.14,
-     "delta_1w": -0.034
+     "value": 0.06,
+     "delta_1w": -0.154
     }
    },
    "USDJPY": {
     "2Y": {
-     "value": 2.845,
-     "delta_1w": -0.112
+     "value": 2.945,
+     "delta_1w": 0.028
     },
     "10Y": {
-     "value": 2.199,
-     "delta_1w": -0.04
+     "value": 2.279,
+     "delta_1w": 0.08
     }
    },
    "USDCHF": {
     "10Y": {
-     "value": 4.375,
-     "delta_1w": -0.053
+     "value": 4.455,
+     "delta_1w": 0.067
     }
    },
    "USDCAD": {
     "2Y": {
-     "value": 1.58,
-     "delta_1w": 0.03
+     "value": 1.68,
+     "delta_1w": 0.17
     },
     "10Y": {
-     "value": 1.32,
-     "delta_1w": 0.02
+     "value": 1.4,
+     "delta_1w": 0.14
     }
    },
    "AUDUSD": {
     "2Y": {
-     "value": -0.245,
-     "delta_1w": -0.01
+     "value": -0.345,
+     "delta_1w": -0.15
     },
     "10Y": {
-     "value": -0.232,
-     "delta_1w": -0.074
+     "value": -0.312,
+     "delta_1w": -0.194
     }
    },
    "NZDUSD": {
     "2Y": {
-     "value": -1.06,
-     "delta_1w": 0.05
+     "value": -1.16,
+     "delta_1w": -0.09
     },
     "10Y": {
-     "value": -0.17,
-     "delta_1w": 0.03
+     "value": -0.25,
+     "delta_1w": -0.09
     }
    }
   },
   "history": {
    "US": {
     "2Y": [
-     [
-      "2026-11-03",
-      4.61
-     ],
-     [
-      "2026-11-04",
-      4.58
-     ],
      [
       "2026-11-05",
       4.46
@@ -1438,17 +1430,17 @@ window.ANALYSIS_DATA = {
      [
       "2026-12-16",
       4.71
+     ],
+     [
+      "2026-12-17",
+      4.81
+     ],
+     [
+      "2026-12-18",
+      4.81
      ]
     ],
     "10Y": [
-     [
-      "2026-11-03",
-      4.95
-     ],
-     [
-      "2026-11-04",
-      4.9
-     ],
      [
       "2026-11-05",
       4.84
@@ -1560,6 +1552,14 @@ window.ANALYSIS_DATA = {
      [
       "2026-12-16",
       4.9
+     ],
+     [
+      "2026-12-17",
+      4.99
+     ],
+     [
+      "2026-12-18",
+      4.98
      ]
     ]
    },
@@ -3636,21 +3636,21 @@ window.ANALYSIS_DATA = {
      "bnk": -1,
      "cb": -2,
      "ind": -1,
-     "yld": 0,
+     "yld": 1,
      "cot": 0,
      "reg": 1,
      "sea": 0
     },
     "why": {
      "bnk": "Bloc majoritar bearish/neutru (ING, MUFG, Natixis x2, TMV) pe NFP -23k și CPI aștept slab mâine, dar nu unanim: Danske (conv. 4-5) și CACIB (via funding EM) rămân structural bullish, iar 3 disidenți FOMC au cerut deja hike. Tilt bearish, nu convingere puternică — CPI de mâine decide.",
-     "cb": "edge -121bp — deja prețuit peste view-ul desk-ului",
+     "cb": "edge -131bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „negativ\"",
-     "yld": "Δ2Y -0.070, adică -0.026 față de media grupului",
-     "cot": "poziționare neutră (percentila 79)",
+     "yld": "Δ2Y +0.070, adică +0.114 față de media grupului",
+     "cot": "poziționare neutră (percentila 73)",
      "reg": "regim -1 × beta -0.5 (VIX 20.38, percentila 77 pe 1 an · spread high yield 3.71%, percentila 96 pe 1 an · S&P -1.73% pe 20 de ședințe, +2.13% pe 5)",
      "sea": "media lunii +0.31%, hit 59% (7 perechi)"
     },
-    "total": -3.5,
+    "total": -2.8,
     "missing": [],
     "contra": "",
     "catalyst": "CPI SUA (iulie) — miercuri 12.08",
@@ -3670,8 +3670,8 @@ window.ANALYSIS_DATA = {
      "bnk": "Fără consens: TMV (CB) și MUFG văd EUR susținut de un ECB mai hawkish decât acum o lună, dar Danske (conv. 5, cea mai înaltă convingere din tot batch-ul) e explicit bearish EUR/USD pe 12 luni, iar ING/KBC stau neutru tehnic.",
      "cb": "edge -22bp — aliniat cu pricing-ul (sub pragul de 25bp)",
      "ind": "etichetă manuală „pozitiv\"",
-     "yld": "Δ2Y -0.005, adică +0.049 față de media grupului",
-     "cot": "short aglomerat (percentila 8) — combustibil de squeeze",
+     "yld": "Δ2Y -0.005, adică +0.029 față de media grupului",
+     "cot": "short aglomerat (percentila 4) — combustibil de squeeze",
      "reg": "regim -1 × beta +0.0 (VIX 20.38, percentila 77 pe 1 an · spread high yield 3.71%, percentila 96 pe 1 an · S&P -1.73% pe 20 de ședințe, +2.13% pe 5)",
      "sea": "media lunii +0.02%, hit 40% (1 perechi)"
     },
@@ -3695,8 +3695,8 @@ window.ANALYSIS_DATA = {
      "bnk": "TMV (fundamental, CB) vede BoE încă divizată spre hike (6-3, gilt cel mai ridicat din G7) — bullish; CACIB vine cu un sell tehnic/poziționare explicit contrarian față de propriul flux de clienți (care cumpărau GBP). Cele două lecturi nu se confirmă reciproc, KBC stă neutru.",
      "cb": "edge -48bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „mixt\"",
-     "yld": "Δ2Y -0.181, adică -0.152 față de media grupului",
-     "cot": "short aglomerat (percentila 2) — combustibil de squeeze",
+     "yld": "Δ2Y -0.181, adică -0.172 față de media grupului",
+     "cot": "short aglomerat (percentila 6) — combustibil de squeeze",
      "reg": "regim -1 × beta -0.3 (VIX 20.38, percentila 77 pe 1 an · spread high yield 3.71%, percentila 96 pe 1 an · S&P -1.73% pe 20 de ședințe, +2.13% pe 5)",
      "sea": "media lunii -0.58%, hit 30% (1 perechi)"
     },
@@ -3712,7 +3712,7 @@ window.ANALYSIS_DATA = {
      "cb": -1,
      "ind": 0,
      "yld": 1,
-     "cot": -1,
+     "cot": 0,
      "reg": 1,
      "sea": 0
     },
@@ -3720,16 +3720,16 @@ window.ANALYSIS_DATA = {
      "bnk": "Contradicția clasică a săptămânii: TMV (fundamental, disident hawkish la BoJ, hike octombrie ~96% prețuit) e bullish JPY, dar bloc-ul comercial (ING, Westpac, CACIB, Danske pe termen scurt) arată short JPY reconstruit după intervenția BoJ-Trezorerie SUA, cu MUFG însuși întorcându-se de la Bullish (07.08) la Neutru (10.08) în decurs de 3 zile.",
      "cb": "edge -36bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „mixt\"",
-     "yld": "Δ2Y +0.042, adică +0.102 față de media grupului",
-     "cot": "long aglomerat (percentila 85) — vulnerabil la dezamăgire",
+     "yld": "Δ2Y +0.042, adică +0.082 față de media grupului",
+     "cot": "poziționare neutră (percentila 73)",
      "reg": "regim -1 × beta -1.0 (VIX 20.38, percentila 77 pe 1 an · spread high yield 3.71%, percentila 96 pe 1 an · S&P -1.73% pe 20 de ședințe, +2.13% pe 5)",
      "sea": "media lunii +0.06%, hit 50% (1 perechi)"
     },
-    "total": -0.2,
+    "total": 0.2,
     "missing": [],
     "contra": "TMV+Danske(structural) bullish vs. ING/Westpac/CACIB/Danske(termen scurt) bearish — scor plafonat la 0",
     "catalyst": "",
-    "rank": 4
+    "rank": 3
    },
    "CHF": {
     "scores": {
@@ -3745,8 +3745,8 @@ window.ANALYSIS_DATA = {
      "bnk": "O singură sursă (TMV), și intern contradictorie: politica SNB e dovish (discuție de dobânzi negative în septembrie), dar raportul prognozează totuși apreciere CHF pe fluxuri de refugiu, nu pe rată. Nicio bancă comercială din batch nu a scris o teză proprie pe franc.",
      "cb": "edge -77bp — deja prețuit peste view-ul desk-ului [citire pe 10Y — 2Y indisponibil]",
      "ind": "etichetă manuală „negativ\"",
-     "yld": "Δ10Y +0.033, adică +0.092 față de media grupului [10Y — 2Y indisponibil]",
-     "cot": "poziționare neutră (percentila 25)",
+     "yld": "Δ10Y +0.033, adică +0.072 față de media grupului [10Y — 2Y indisponibil]",
+     "cot": "poziționare neutră (percentila 27)",
      "reg": "regim -1 × beta +0.5 (VIX 20.38, percentila 77 pe 1 an · spread high yield 3.71%, percentila 96 pe 1 an · S&P -1.73% pe 20 de ședințe, +2.13% pe 5)",
      "sea": "media lunii +0.18%, hit 60% (1 perechi)"
     },
@@ -3770,8 +3770,8 @@ window.ANALYSIS_DATA = {
      "bnk": "Singurele două surse din batch (TMV, MUFG) sunt aliniate bullish: GDP T2 a bătut cu mult proiecția proprie BoC (3,4% vs 2,5%), bias-ul de relaxare a dispărut, iar petrolul mai ridicat susține CAD. Breadth redusă (2 surse) ține scorul la +1, nu +2.",
      "cb": "edge -63bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „pozitiv\"",
-     "yld": "Δ2Y -0.100, adică -0.060 față de media grupului",
-     "cot": "poziționare neutră (percentila 29)",
+     "yld": "Δ2Y -0.100, adică -0.080 față de media grupului",
+     "cot": "poziționare neutră (percentila 58)",
      "reg": "regim -1 × beta +1.0 (VIX 20.38, percentila 77 pe 1 an · spread high yield 3.71%, percentila 96 pe 1 an · S&P -1.73% pe 20 de ședințe, +2.13% pe 5)",
      "sea": "media lunii -0.31%, hit 30% (1 perechi)"
     },
@@ -3786,7 +3786,7 @@ window.ANALYSIS_DATA = {
      "bnk": 2,
      "cb": 0,
      "ind": 0,
-     "yld": 0,
+     "yld": -1,
      "cot": 2,
      "reg": -1,
      "sea": -1
@@ -3795,12 +3795,12 @@ window.ANALYSIS_DATA = {
      "bnk": "Cel mai aliniat bloc din tot batch-ul: TMV, MUFG (de două ori, inclusiv o idee nouă Long AUD/JPY) și ING converg independent pe AUD bullish — RBA hawkish-hold, ~44% din analiști încă văd un hike, plus suportul de la petrol/cupru.",
      "cb": "edge +13bp — aliniat cu pricing-ul (sub pragul de 25bp)",
      "ind": "etichetă manuală „mixt\"",
-     "yld": "Δ2Y -0.080, adică -0.037 față de media grupului",
-     "cot": "short aglomerat (percentila 6) — combustibil de squeeze",
+     "yld": "Δ2Y -0.080, adică -0.057 față de media grupului",
+     "cot": "short aglomerat (percentila 8) — combustibil de squeeze",
      "reg": "regim -1 × beta +1.0 (VIX 20.38, percentila 77 pe 1 an · spread high yield 3.71%, percentila 96 pe 1 an · S&P -1.73% pe 20 de ședințe, +2.13% pe 5)",
      "sea": "media lunii -0.50%, hit 30% (1 perechi)"
     },
-    "total": 3.2,
+    "total": 2.5,
     "missing": [],
     "contra": "",
     "catalyst": "",
@@ -3820,8 +3820,8 @@ window.ANALYSIS_DATA = {
      "bnk": "Singura sursă (TMV): prima majorare RBNZ din 2023, ciclu deschis spre ~3,00% OCR. Convingere temperată de propriul raport — șomaj la maxim de 11 ani (5,6%) și inflație ex-combustibil doar în bandă (2,9%) — risc dovish real la Declarația de mâine (12.08).",
      "cb": "edge -65bp — deja prețuit peste view-ul desk-ului",
      "ind": "etichetă manuală „mixt\"",
-     "yld": "Δ2Y -0.020, adică +0.032 față de media grupului",
-     "cot": "poziționare neutră (percentila 25)",
+     "yld": "Δ2Y -0.020, adică +0.012 față de media grupului",
+     "cot": "poziționare neutră (percentila 40)",
      "reg": "regim -1 × beta +1.0 (VIX 20.38, percentila 77 pe 1 an · spread high yield 3.71%, percentila 96 pe 1 an · S&P -1.73% pe 20 de ședințe, +2.13% pe 5)",
      "sea": "media lunii -1.04%, hit 50% (1 perechi)"
     },
@@ -3829,14 +3829,14 @@ window.ANALYSIS_DATA = {
     "missing": [],
     "contra": "",
     "catalyst": "RBNZ Monetary Policy Statement — miercuri 12.08",
-    "rank": 3
+    "rank": 4
    }
   },
   "ranked": [
    "AUD",
    "EUR",
-   "NZD",
    "JPY",
+   "NZD",
    "CAD",
    "GBP",
    "CHF",
@@ -3845,24 +3845,7 @@ window.ANALYSIS_DATA = {
   "pairs": [
    {
     "pair": "AUDUSD",
-    "gap": 6.7,
-    "band": "CLEAR",
-    "dir": "LONG",
-    "verdict": "BOOK",
-    "note": "diferență peste prag, criteriile 1-2 confirmă, catalizator în fereastră",
-    "catalyst": "CPI SUA (iulie) — miercuri 12.08",
-    "blind": [],
-    "cross": false,
-    "legs": {
-     "base": "AUD",
-     "quote": "USD",
-     "base_total": 3.2,
-     "quote_total": -3.5
-    }
-   },
-   {
-    "pair": "EURUSD",
-    "gap": 5.0,
+    "gap": 5.3,
     "band": "THIN",
     "dir": "LONG",
     "verdict": "WATCH",
@@ -3871,44 +3854,27 @@ window.ANALYSIS_DATA = {
     "blind": [],
     "cross": false,
     "legs": {
-     "base": "EUR",
+     "base": "AUD",
      "quote": "USD",
-     "base_total": 1.5,
-     "quote_total": -3.5
+     "base_total": 2.5,
+     "quote_total": -2.8
     }
    },
    {
-    "pair": "NZDUSD",
-    "gap": 3.5,
+    "pair": "EURUSD",
+    "gap": 4.3,
     "band": "NOISE",
     "dir": "LONG",
-    "verdict": "SUB PRAG",
-    "note": "diferență în zona de zgomot — fără trade",
-    "catalyst": "RBNZ Monetary Policy Statement — miercuri 12.08 · CPI SUA (iulie) — miercuri 12.08",
-    "blind": [],
-    "cross": false,
-    "legs": {
-     "base": "NZD",
-     "quote": "USD",
-     "base_total": 0.0,
-     "quote_total": -3.5
-    }
-   },
-   {
-    "pair": "USDJPY",
-    "gap": -3.3,
-    "band": "NOISE",
-    "dir": "SHORT",
     "verdict": "SUB PRAG",
     "note": "diferență în zona de zgomot — fără trade",
     "catalyst": "CPI SUA (iulie) — miercuri 12.08",
     "blind": [],
     "cross": false,
     "legs": {
-     "base": "USD",
-     "quote": "JPY",
-     "base_total": -3.5,
-     "quote_total": -0.2
+     "base": "EUR",
+     "quote": "USD",
+     "base_total": 1.5,
+     "quote_total": -2.8
     }
    },
    {
@@ -3929,24 +3895,7 @@ window.ANALYSIS_DATA = {
     }
    },
    {
-    "pair": "AUDNZD",
-    "gap": 3.2,
-    "band": "NOISE",
-    "dir": "LONG",
-    "verdict": "SUB PRAG",
-    "note": "diferență în zona de zgomot — fără trade",
-    "catalyst": "RBNZ Monetary Policy Statement — miercuri 12.08",
-    "blind": [],
-    "cross": true,
-    "legs": {
-     "base": "AUD",
-     "quote": "NZD",
-     "base_total": 3.2,
-     "quote_total": 0.0
-    }
-   },
-   {
-    "pair": "USDCAD",
+    "pair": "USDJPY",
     "gap": -3.0,
     "band": "NOISE",
     "dir": "SHORT",
@@ -3957,9 +3906,77 @@ window.ANALYSIS_DATA = {
     "cross": false,
     "legs": {
      "base": "USD",
+     "quote": "JPY",
+     "base_total": -2.8,
+     "quote_total": 0.2
+    }
+   },
+   {
+    "pair": "NZDUSD",
+    "gap": 2.8,
+    "band": "NOISE",
+    "dir": "LONG",
+    "verdict": "SUB PRAG",
+    "note": "diferență în zona de zgomot — fără trade",
+    "catalyst": "RBNZ Monetary Policy Statement — miercuri 12.08 · CPI SUA (iulie) — miercuri 12.08",
+    "blind": [],
+    "cross": false,
+    "legs": {
+     "base": "NZD",
+     "quote": "USD",
+     "base_total": 0.0,
+     "quote_total": -2.8
+    }
+   },
+   {
+    "pair": "AUDNZD",
+    "gap": 2.5,
+    "band": "NOISE",
+    "dir": "LONG",
+    "verdict": "SUB PRAG",
+    "note": "diferență în zona de zgomot — fără trade",
+    "catalyst": "RBNZ Monetary Policy Statement — miercuri 12.08",
+    "blind": [],
+    "cross": true,
+    "legs": {
+     "base": "AUD",
+     "quote": "NZD",
+     "base_total": 2.5,
+     "quote_total": 0.0
+    }
+   },
+   {
+    "pair": "USDCAD",
+    "gap": -2.3,
+    "band": "NOISE",
+    "dir": "SHORT",
+    "verdict": "SUB PRAG",
+    "note": "diferență în zona de zgomot — fără trade",
+    "catalyst": "CPI SUA (iulie) — miercuri 12.08",
+    "blind": [],
+    "cross": false,
+    "legs": {
+     "base": "USD",
      "quote": "CAD",
-     "base_total": -3.5,
+     "base_total": -2.8,
      "quote_total": -0.5
+    }
+   },
+   {
+    "pair": "GBPJPY",
+    "gap": -2.0,
+    "band": "NOISE",
+    "dir": "SHORT",
+    "verdict": "SUB PRAG",
+    "note": "diferență în zona de zgomot — fără trade",
+    "catalyst": "",
+    "blind": [],
+    "cross": true,
+    "legs": {
+     "base": "GBP",
+     "quote": "JPY",
+     "base_total": -1.8,
+     "quote_total": 0.2
     }
    },
    {
@@ -3980,25 +3997,8 @@ window.ANALYSIS_DATA = {
     }
    },
    {
-    "pair": "GBPUSD",
-    "gap": 1.7,
-    "band": "NOISE",
-    "dir": "LONG",
-    "verdict": "SUB PRAG",
-    "note": "diferență în zona de zgomot — fără trade",
-    "catalyst": "CPI SUA (iulie) — miercuri 12.08",
-    "blind": [],
-    "cross": false,
-    "legs": {
-     "base": "GBP",
-     "quote": "USD",
-     "base_total": -1.8,
-     "quote_total": -3.5
-    }
-   },
-   {
     "pair": "EURJPY",
-    "gap": 1.7,
+    "gap": 1.3,
     "band": "NOISE",
     "dir": "LONG",
     "verdict": "SUB PRAG",
@@ -4010,46 +4010,29 @@ window.ANALYSIS_DATA = {
      "base": "EUR",
      "quote": "JPY",
      "base_total": 1.5,
-     "quote_total": -0.2
+     "quote_total": 0.2
     }
    },
    {
-    "pair": "GBPJPY",
-    "gap": -1.6,
+    "pair": "GBPUSD",
+    "gap": 1.0,
     "band": "NOISE",
-    "dir": "SHORT",
-    "verdict": "SUB PRAG",
-    "note": "diferență în zona de zgomot — fără trade",
-    "catalyst": "",
-    "blind": [],
-    "cross": true,
-    "legs": {
-     "base": "GBP",
-     "quote": "JPY",
-     "base_total": -1.8,
-     "quote_total": -0.2
-    }
-   },
-   {
-    "pair": "USDCHF",
-    "gap": -1.3,
-    "band": "NOISE",
-    "dir": "SHORT",
+    "dir": "LONG",
     "verdict": "SUB PRAG",
     "note": "diferență în zona de zgomot — fără trade",
     "catalyst": "CPI SUA (iulie) — miercuri 12.08",
     "blind": [],
     "cross": false,
     "legs": {
-     "base": "USD",
-     "quote": "CHF",
-     "base_total": -3.5,
-     "quote_total": -2.2
+     "base": "GBP",
+     "quote": "USD",
+     "base_total": -1.8,
+     "quote_total": -2.8
     }
    },
    {
     "pair": "CADJPY",
-    "gap": -0.3,
+    "gap": -0.7,
     "band": "NOISE",
     "dir": "SHORT",
     "verdict": "SUB PRAG",
@@ -4061,7 +4044,24 @@ window.ANALYSIS_DATA = {
      "base": "CAD",
      "quote": "JPY",
      "base_total": -0.5,
-     "quote_total": -0.2
+     "quote_total": 0.2
+    }
+   },
+   {
+    "pair": "USDCHF",
+    "gap": -0.6,
+    "band": "NOISE",
+    "dir": "SHORT",
+    "verdict": "SUB PRAG",
+    "note": "diferență în zona de zgomot — fără trade",
+    "catalyst": "CPI SUA (iulie) — miercuri 12.08",
+    "blind": [],
+    "cross": false,
+    "legs": {
+     "base": "USD",
+     "quote": "CHF",
+     "base_total": -2.8,
+     "quote_total": -2.2
     }
    }
   ],
