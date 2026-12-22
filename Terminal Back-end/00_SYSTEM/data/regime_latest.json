@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-21",
- "asof": "2026-12-18",
+ "updated": "2026-12-22",
+ "asof": "2026-12-21",
  "score": 0,
  "raw": -0.1,
  "label": "NEUTRU",
- "vix": 17.39,
+ "vix": 17.0,
  "components": [
   {
    "key": "vix",
    "label": "VIX",
-   "value": 17.39,
-   "pctile": 48,
+   "value": 17.0,
+   "pctile": 41,
    "score": 0,
    "weight": 0.35,
-   "asof": "2026-12-18",
-   "why": "VIX 17.39, percentila 48 pe 1 an"
+   "asof": "2026-12-21",
+   "why": "VIX 17.00, percentila 41 pe 1 an"
   },
   {
    "key": "credit",
    "label": "HY OAS",
-   "value": 3.65,
-   "pctile": 96,
+   "value": 3.57,
+   "pctile": 93,
    "score": -2,
    "weight": 0.35,
-   "asof": "2026-12-18",
-   "why": "spread high yield 3.65%, percentila 96 pe 1 an"
+   "asof": "2026-12-21",
+   "why": "spread high yield 3.57%, percentila 93 pe 1 an"
   },
   {
    "key": "momentum",
    "label": "S&P momentum",
-   "value": 1.75,
+   "value": 6.35,
    "pctile": null,
    "score": 2,
    "weight": 0.3,
-   "asof": "2026-12-18",
-   "why": "S&P +1.75% pe 20 de ședințe, +3.33% pe 5"
+   "asof": "2026-12-21",
+   "why": "S&P +6.35% pe 20 de ședințe, +5.22% pe 5"
   }
  ],
- "why": "VIX 17.39, percentila 48 pe 1 an · spread high yield 3.65%, percentila 96 pe 1 an · S&P +1.75% pe 20 de ședințe, +3.33% pe 5",
+ "why": "VIX 17.00, percentila 41 pe 1 an · spread high yield 3.57%, percentila 93 pe 1 an · S&P +6.35% pe 20 de ședințe, +5.22% pe 5",
  "weights": {
   "vix": 0.35,
   "credit": 0.35,
