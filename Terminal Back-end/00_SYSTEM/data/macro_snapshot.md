@@ -1,4 +1,4 @@
-# MACRO SNAPSHOT — 2026-12-25
+# MACRO SNAPSHOT — 2026-12-26
 
 ## COT (as of 2026-12-21) — Leveraged Funds (TFF)
 
