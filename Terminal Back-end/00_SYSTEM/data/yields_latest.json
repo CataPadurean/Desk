@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "status": {
   "US": "ok",
   "EUR": "ok",
   "GBP": "ok",
   "CAD": "ok",
   "JPY": "ok",
-  "CHF": "parțial — 2Y indisponibil (SNB (rendoblid) 2Y: date vechi (2025-07-31) || SNB (rendoblid) 10Y: date vechi (2025-07-31) || SNB (rendoblid): fără tenoruri noi/proaspete || stooq_chf: RuntimeError: Stooq: <urlopen error timed out>; <urlopen error timed out> || SNB RSS (doar 10Y): fără tenoruri noi/proaspete || manual: RuntimeError: fără serie manuală pentru CHF)",
+  "CHF": "parțial — 2Y indisponibil (SNB (rendoblid) 2Y: date vechi (2025-07-31) || SNB (rendoblid) 10Y: date vechi (2025-07-31) || SNB (rendoblid): fără tenoruri noi/proaspete || stooq_chf: RuntimeError: Stooq: 2ychy.b: răspuns non-CSV ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name='); 10ychy.b: răspuns non-CSV ('<!DOCTYPE || SNB RSS (doar 10Y): fără tenoruri noi/proaspete || manual: RuntimeError: fără serie manuală pentru CHF)",
   "AUD": "ok",
   "NZD": "stale — ultima valoare 2026-07-30 (src_rbnz: RuntimeError: RBNZ B2: HTTP Error 403: Forbidden || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi) 2Y: date vechi (2026-07-30) || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi) 10Y: date vechi (2026-07-30) || manual — RBNZ pagina B2 — Secondary market government bond closing yields (NZFMA, lag 1 zi): fără tenoruri noi/proaspete)"
  },
@@ -23,26 +23,26 @@
  "levels": {
   "US": {
    "2Y": {
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "value": 4.85,
-    "delta_1w": 0.18
+    "delta_1w": 0.04
    },
    "10Y": {
-    "date": "2026-12-22",
-    "value": 5.02,
-    "delta_1w": 0.18
+    "date": "2026-12-24",
+    "value": 5.04,
+    "delta_1w": 0.05
    }
   },
   "EUR": {
    "2Y": {
-    "date": "2026-12-24",
-    "value": 3.022,
-    "delta_1w": 0.053
+    "date": "2026-12-28",
+    "value": 3.005,
+    "delta_1w": 0.036
    },
    "10Y": {
-    "date": "2026-12-24",
-    "value": 3.3,
-    "delta_1w": 0.086
+    "date": "2026-12-28",
+    "value": 3.309,
+    "delta_1w": 0.074
    }
   },
   "GBP": {
@@ -83,21 +83,21 @@
   },
   "CHF": {
    "10Y": {
-    "date": "2026-12-28",
-    "value": 0.613,
-    "delta_1w": 0.103
+    "date": "2026-12-29",
+    "value": 0.643,
+    "delta_1w": 0.118
    }
   },
   "AUD": {
    "2Y": {
-    "date": "2026-12-16",
-    "value": 4.465,
-    "delta_1w": -0.08
+    "date": "2026-12-23",
+    "value": 4.583,
+    "delta_1w": 0.118
    },
    "10Y": {
-    "date": "2026-12-16",
-    "value": 4.668,
-    "delta_1w": -0.094
+    "date": "2026-12-23",
+    "value": 4.823,
+    "delta_1w": 0.155
    }
   },
   "NZD": {
@@ -116,82 +116,74 @@
  "spreads": {
   "EURUSD": {
    "2Y": {
-    "value": -1.828,
-    "delta_1w": -0.127
+    "value": -1.845,
+    "delta_1w": -0.004
    },
    "10Y": {
-    "value": -1.72,
-    "delta_1w": -0.094
+    "value": -1.731,
+    "delta_1w": 0.024
    }
   },
   "GBPUSD": {
    "2Y": {
     "value": -0.367,
-    "delta_1w": -0.361
+    "delta_1w": -0.221
    },
    "10Y": {
-    "value": 0.02,
-    "delta_1w": -0.234
+    "value": 0.0,
+    "delta_1w": -0.104
    }
   },
   "USDJPY": {
    "2Y": {
     "value": 2.958,
-    "delta_1w": 0.158
+    "delta_1w": 0.018
    },
    "10Y": {
-    "value": 2.255,
-    "delta_1w": 0.148
+    "value": 2.275,
+    "delta_1w": 0.018
    }
   },
   "USDCHF": {
    "10Y": {
-    "value": 4.407,
-    "delta_1w": 0.077
+    "value": 4.397,
+    "delta_1w": -0.068
    }
   },
   "USDCAD": {
    "2Y": {
     "value": 1.61,
-    "delta_1w": 0.15
+    "delta_1w": 0.01
    },
    "10Y": {
-    "value": 1.32,
-    "delta_1w": 0.15
+    "value": 1.34,
+    "delta_1w": 0.02
    }
   },
   "AUDUSD": {
    "2Y": {
-    "value": -0.385,
-    "delta_1w": -0.26
+    "value": -0.267,
+    "delta_1w": 0.078
    },
    "10Y": {
-    "value": -0.352,
-    "delta_1w": -0.274
+    "value": -0.217,
+    "delta_1w": 0.105
    }
   },
   "NZDUSD": {
    "2Y": {
     "value": -1.2,
-    "delta_1w": -0.2
+    "delta_1w": -0.06
    },
    "10Y": {
-    "value": -0.29,
-    "delta_1w": -0.17
+    "value": -0.31,
+    "delta_1w": -0.04
    }
   }
  },
  "history": {
   "US": {
    "2Y": [
-    [
-     "2026-11-09",
-     4.56
-    ],
-    [
-     "2026-11-10",
-     4.73
-    ],
     [
      "2026-11-12",
      4.86
@@ -303,17 +295,17 @@
     [
      "2026-12-22",
      4.85
+    ],
+    [
+     "2026-12-23",
+     4.86
+    ],
+    [
+     "2026-12-24",
+     4.85
     ]
    ],
    "10Y": [
-    [
-     "2026-11-09",
-     4.88
-    ],
-    [
-     "2026-11-10",
-     4.98
-    ],
     [
      "2026-11-12",
      5.1
@@ -425,15 +417,19 @@
     [
      "2026-12-22",
      5.02
+    ],
+    [
+     "2026-12-23",
+     5.03
+    ],
+    [
+     "2026-12-24",
+     5.04
     ]
    ]
   },
   "EUR": {
    "2Y": [
-    [
-     "2026-11-13",
-     3.0718048758
-    ],
     [
      "2026-11-16",
      3.1090750626
@@ -549,13 +545,13 @@
     [
      "2026-12-24",
      3.0220145459
+    ],
+    [
+     "2026-12-28",
+     3.0049943381
     ]
    ],
    "10Y": [
-    [
-     "2026-11-13",
-     3.4115908883
-    ],
     [
      "2026-11-16",
      3.4224059614
@@ -671,6 +667,10 @@
     [
      "2026-12-24",
      3.2999501532
+    ],
+    [
+     "2026-12-28",
+     3.3094149421
     ]
    ]
   },
@@ -1416,10 +1416,6 @@
    "2Y": [],
    "10Y": [
     [
-     "2026-11-13",
-     0.593
-    ],
-    [
      "2026-11-16",
      0.595
     ],
@@ -1534,31 +1530,15 @@
     [
      "2026-12-28",
      0.613
+    ],
+    [
+     "2026-12-29",
+     0.643
     ]
    ]
   },
   "AUD": {
    "2Y": [
-    [
-     "2026-11-05",
-     4.784
-    ],
-    [
-     "2026-11-06",
-     4.748
-    ],
-    [
-     "2026-11-09",
-     4.756
-    ],
-    [
-     "2026-11-10",
-     4.744
-    ],
-    [
-     "2026-11-11",
-     4.807
-    ],
     [
      "2026-11-12",
      4.795
@@ -1658,29 +1638,29 @@
     [
      "2026-12-16",
      4.465
+    ],
+    [
+     "2026-12-17",
+     4.503
+    ],
+    [
+     "2026-12-18",
+     4.523
+    ],
+    [
+     "2026-12-21",
+     4.53
+    ],
+    [
+     "2026-12-22",
+     4.549
+    ],
+    [
+     "2026-12-23",
+     4.583
     ]
    ],
    "10Y": [
-    [
-     "2026-11-05",
-     5.009
-    ],
-    [
-     "2026-11-06",
-     4.983
-    ],
-    [
-     "2026-11-09",
-     5.003
-    ],
-    [
-     "2026-11-10",
-     4.989
-    ],
-    [
-     "2026-11-11",
-     5.044
-    ],
     [
      "2026-11-12",
      5.039
@@ -1780,6 +1760,26 @@
     [
      "2026-12-16",
      4.668
+    ],
+    [
+     "2026-12-17",
+     4.731
+    ],
+    [
+     "2026-12-18",
+     4.768
+    ],
+    [
+     "2026-12-21",
+     4.769
+    ],
+    [
+     "2026-12-22",
+     4.793
+    ],
+    [
+     "2026-12-23",
+     4.823
     ]
    ]
   },
